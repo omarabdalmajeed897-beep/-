@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="mute_adhan_shortcut"
+        android:enabled="true"
+        android:icon="@drawable/noor_logo"
+        android:shortcutShortLabel="@string/shortcut_mute_short"
+        android:shortcutLongLabel="@string/shortcut_mute_long">
+        <intent
+            android:action="com.nooralislam.app.ACTION_SHORTCUT_MUTE_ADHAN"
+            android:targetPackage="com.nooralislam.app"
+            android:targetClass="com.nooralislam.app.MainActivity" />
+    </shortcut>
+</shortcuts>

@@ -1,0 +1,2 @@
+-keep class com.nooralislam.app.data.** { *; }
+-keepattributes Signature
